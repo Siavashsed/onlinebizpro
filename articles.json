@@ -908,5 +908,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Ten Strangers and Zero Dollars Will Tell You If Your Idea Works",
+    "slug": "validate-idea-ten-strangers",
+    "meta_description": "Validate a business idea for free by getting ten strangers to commit real money or time before you build. My tested process, thresholds and mistakes.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Ryan Cross",
+    "image": "https://images.pexels.com/photos/39219480/pexels-photo-39219480.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "cbinsights.com",
+      "bls.gov",
+      "trends.google.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Apple's iOS 14 Privacy Move Just Broke Facebook Ad Targeting",
+    "slug": "ios-14-privacy-facebook-ads-2020",
+    "meta_description": "Apple's June 2020 iOS 14 announcement threatens Facebook ad tracking. Here's what small online businesses should change now, from someone who's sold three.",
+    "date": "May 02, 2020",
+    "date_iso": "2020-05-02",
+    "author": "Vesna Markovic",
+    "image": "https://images.pexels.com/photos/7621012/pexels-photo-7621012.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "developer.apple.com",
+      "facebook.com",
+      "census.gov"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
