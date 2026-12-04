@@ -963,5 +963,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your First 100 Customers Are Hiding in Conversations You Haven't Started",
+    "slug": "first-100-customers-without-paid-ads",
+    "meta_description": "Find your first 100 customers without paid ads: warm intros, community answers, plain cold outreach, and hand-done onboarding. Real numbers from three exits.",
+    "date": "December 04, 2026",
+    "date_iso": "2026-12-04",
+    "author": "Ryan Cross",
+    "image": "https://images.pexels.com/photos/8553894/pexels-photo-8553894.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "cbinsights.com",
+      "paulgraham.com"
+    ],
+    "posted_iso": "2026-12-04",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
