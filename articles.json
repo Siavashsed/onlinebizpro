@@ -997,5 +997,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Productized Service Is Underpriced By 40 Percent. Here's the Math.",
+    "slug": "price-productized-service-maximum-profit",
+    "meta_description": "How to price a productized service for maximum profit: start from margin, anchor with tiers, cap scope, and raise prices on a schedule.",
+    "date": "December 06, 2026",
+    "date_iso": "2026-12-06",
+    "author": "Ryan Cross",
+    "image": "https://images.pexels.com/photos/6284359/pexels-photo-6284359.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "hbr.org",
+      "mckinsey.com"
+    ],
+    "posted_iso": "2026-12-06",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
