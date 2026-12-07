@@ -1014,5 +1014,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your First 10,000 Email Subscribers Will Cost Less Than You Fear",
+    "slug": "email-list-zero-to-10000-subscribers",
+    "meta_description": "How to build an email list from zero to 10,000 subscribers: one offer, three channels, and the mistakes that cost me months. No fluff.",
+    "date": "December 07, 2026",
+    "date_iso": "2026-12-07",
+    "author": "Ryan Cross",
+    "image": "https://images.pexels.com/photos/6779630/pexels-photo-6779630.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "litmus.com",
+      "sumo.com",
+      "support.google.com"
+    ],
+    "posted_iso": "2026-12-07",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
