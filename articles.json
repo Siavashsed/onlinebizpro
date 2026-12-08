@@ -1032,5 +1032,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Solo Founders Need Five Tools and Waste Money on Twenty",
+    "slug": "tools-solo-founder-needs-waste",
+    "meta_description": "The tools a solo founder needs are fewer than you think. Here's what's worth paying for, what quietly drains your bank account, and how to audit both.",
+    "date": "December 08, 2026",
+    "date_iso": "2026-12-08",
+    "author": "Ryan Cross",
+    "image": "https://images.pexels.com/photos/373904/pexels-photo-373904.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "census.gov",
+      "zylo.com",
+      "cbinsights.com"
+    ],
+    "posted_iso": "2026-12-08",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
