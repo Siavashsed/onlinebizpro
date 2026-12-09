@@ -1050,5 +1050,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your First Consulting Client Won't Come From Posting on LinkedIn",
+    "slug": "first-consulting-client-linkedin",
+    "meta_description": "Landing your first consulting client on LinkedIn takes a list of 50 warm contacts and a short DM, not another post. Here's the exact process I use.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Adaeze Onyeka",
+    "image": "https://images.pexels.com/photos/3568689/pexels-photo-3568689.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "edelman.com",
+      "linkedin.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Google's March 2024 Spam Purge Hit Small Sites Hardest",
+    "slug": "google-march-2024-core-update-spam",
+    "meta_description": "Google's March 2024 core update and new spam policies wiped out traffic for many small sites. Here's what happened, who got hit, and what to do about it.",
+    "date": "October 21, 2024",
+    "date_iso": "2024-10-21",
+    "author": "Derek Sullivan",
+    "image": "https://images.pexels.com/photos/7887816/pexels-photo-7887816.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "blog.google",
+      "developers.google.com",
+      "searchengineland.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
