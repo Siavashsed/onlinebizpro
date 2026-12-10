@@ -1086,5 +1086,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Newsletter Doesn't Need You to Write Every Issue",
+    "slug": "profitable-newsletter-without-writing-every-issue",
+    "meta_description": "A bootstrapped founder explains how to build a profitable newsletter business with curators, editors and a tight system instead of writing every issue.",
+    "date": "December 10, 2026",
+    "date_iso": "2026-12-10",
+    "author": "Adaeze Onyeka",
+    "image": "https://images.pexels.com/photos/4174742/pexels-photo-4174742.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "litmus.com",
+      "substack.com",
+      "mailchimp.com"
+    ],
+    "posted_iso": "2026-12-10",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
