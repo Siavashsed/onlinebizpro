@@ -1121,5 +1121,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Most Online Businesses Die in Year One Because Nobody Wanted Them",
+    "slug": "online-businesses-fail-year-one",
+    "meta_description": "Why most online businesses fail in year one: no real demand, burned cash, and rented traffic. Here's what a three-time founder does differently.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Siavash Sadighi",
+    "image": "https://images.pexels.com/photos/19996230/pexels-photo-19996230.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "bls.gov",
+      "cbinsights.com",
+      "paulgraham.com"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
