@@ -1173,5 +1173,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Sales Page Fails Before the Second Scroll",
+    "slug": "founder-sales-page-that-converts",
+    "meta_description": "Founder-tested rules for writing sales pages that convert: specific headlines, real proof, less friction, and testing that fits small traffic.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Siavash Sadighi",
+    "image": "https://images.pexels.com/photos/7245921/pexels-photo-7245921.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nngroup.com",
+      "baymard.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Shopify Cut 20% of Staff and Sold Its Warehouses. Sellers Should Listen",
+    "slug": "shopify-2023-layoffs-logistics-sale",
+    "meta_description": "Shopify's May 2023 layoffs and logistics sale carry a blunt lesson for sellers about fulfillment, platforms and who really owns the risk.",
+    "date": "October 18, 2023",
+    "date_iso": "2023-10-18",
+    "author": "Vesna Markovic",
+    "image": "https://images.pexels.com/photos/5025635/pexels-photo-5025635.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "census.gov",
+      "news.shopify.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
