@@ -1245,5 +1245,47 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your First-Year Churn Problem Starts in Week One",
+    "slug": "reduce-customer-churn-first-year",
+    "meta_description": "Reduce customer churn in year one by fixing week one, failed payments and bad-fit signups before you spend another dollar on ads.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Vesna Markovic",
+    "image": "https://images.pexels.com/photos/7580919/pexels-photo-7580919.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "paddle.com",
+      "docs.stripe.com",
+      "ftc.gov",
+      "reuters.com",
+      "leginfo.legislature.ca.gov",
+      "hbr.org"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Gmail and Yahoo Just Put a 0.3% Leash on Your List",
+    "slug": "gmail-yahoo-2024-bulk-sender-rules",
+    "meta_description": "Gmail and Yahoo's 2024 bulk sender rules are live. What SPF, DKIM, DMARC and the 0.3% spam limit mean for your online business.",
+    "date": "December 04, 2024",
+    "date_iso": "2024-12-04",
+    "author": "Keiko Adams",
+    "image": "https://images.pexels.com/photos/4974913/pexels-photo-4974913.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "blog.google",
+      "support.google.com",
+      "senders.yahooinc.com",
+      "datatracker.ietf.org",
+      "ic3.gov"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
