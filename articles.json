@@ -1307,5 +1307,27 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Twelve Compliments, Zero Sales: Make Strangers Pay Before You Build",
+    "slug": "validate-business-idea-before-building",
+    "meta_description": "Validate a business idea without spending a dollar: interview strangers, ask for money early, and set your kill number before you start.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "Keiko Adams",
+    "image": "https://images.pexels.com/photos/5439467/pexels-photo-5439467.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "cbinsights.com",
+      "bls.gov",
+      "pubsonline.informs.org",
+      "momtestbook.com",
+      "ftc.gov",
+      "techcrunch.com"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
