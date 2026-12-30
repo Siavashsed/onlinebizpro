@@ -1368,5 +1368,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your First 100 Customers Are a List, Not an Ad Budget",
+    "slug": "first-100-customers-by-hand",
+    "meta_description": "Find your first 100 customers without paid ads by messaging real people, working small communities and asking every buyer for a referral.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Vesna Markovic",
+    "image": "https://images.pexels.com/photos/3807764/pexels-photo-3807764.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "cbinsights.com",
+      "backlinko.com",
+      "paulgraham.com",
+      "lennysnewsletter.com",
+      "nielsen.com"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
