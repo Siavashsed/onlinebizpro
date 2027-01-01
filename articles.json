@@ -1428,5 +1428,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "10,000 Email Subscribers Takes One Good Offer, Not Twelve Freebies",
+    "slug": "10000-email-subscribers-one-offer",
+    "meta_description": "Building an email list from zero to 10,000 subscribers takes one sharp offer, steady traffic and clean sending. Here's the math I'd run first.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Keiko Adams",
+    "image": "https://images.pexels.com/photos/6889214/pexels-photo-6889214.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "unbounce.com",
+      "support.google.com",
+      "ftc.gov",
+      "apple.com"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
