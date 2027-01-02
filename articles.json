@@ -1447,5 +1447,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your $400 Tool Stack Won't Make a Single Sales Call",
+    "slug": "solo-founder-tools-money-pit",
+    "meta_description": "The tools a solo founder needs fit on an index card. Here's what I'd pay for, what I'd cancel today, and the mistake that taught me.",
+    "date": "January 02, 2027",
+    "date_iso": "2027-01-02",
+    "author": "Keiko Adams",
+    "image": "https://images.pexels.com/photos/6325931/pexels-photo-6325931.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "stripe.com",
+      "crresearch.com",
+      "zylo.com",
+      "census.gov"
+    ],
+    "posted_iso": "2027-01-02",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
